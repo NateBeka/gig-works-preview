@@ -1,0 +1,1 @@
+import{ci as Te,ta as g,vt as u}from"./main-RCLQXKES.js";var e=[`super_admin`];function c(){let r=g(u);return Te(()=>e.includes(r.role()??``))}export{c as t};

@@ -1,0 +1,1 @@
+var e={received:`info`,not_understood:`warning`,not_allowed:`danger`,queued:`neutral`,sent:`brand`,delivered:`success`,failed:`danger`};export{e as t};

@@ -1,0 +1,1 @@
+import{t as H}from"./chunk-BGkfNruB.js";import"./chunk-DC69KIln.js";import"./chunk-94qXqwNm.js";import"./main-RCLQXKES.js";var r=[{path:``,providers:H(),children:[{path:``,loadComponent:()=>import(`./chunk-BWjrgGj8.js`).then(e=>e.SettingsPage)}]}];export{r as default};

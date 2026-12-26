@@ -1,0 +1,30 @@
+name: Design comment
+description: Comment on one screen of the app or the console
+title: "Screen: "
+body:
+  - type: markdown
+    attributes:
+      value: Comments here are public. Please do not write private information.
+  - type: input
+    id: screen
+    attributes:
+      label: Screen number
+      placeholder: C5
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: You can paste a screenshot here.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: How important is it?
+      options:
+        - Must change
+        - Suggestion
+    validations:
+      required: true

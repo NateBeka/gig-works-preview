@@ -1,0 +1,1 @@
+var e=/^0([79]\d{8})$/;var o=/^\+?251([79]\d{8})$/;function l(t){let n=(t??``).replace(/[\s\-().]/g,``),r=e.exec(n)??o.exec(n);return r?`+251${r[1]}`:null}function i(t){let n=/^\+251(\d{3})(\d{3})(\d{3})$/.exec(t);return n?`0${n[1]} ${n[2]} ${n[3]}`:t}var s=t=>{let n=String(t.value??``).trim();return!n||l(n)?null:{phone:!0}};export{l as n,s as r,i as t};

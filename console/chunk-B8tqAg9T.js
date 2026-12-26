@@ -1,0 +1,1 @@
+import{t as I}from"./chunk-C6DV7JJv.js";import"./chunk-B5MZ8hzh.js";import"./chunk-94qXqwNm.js";import"./main-RCLQXKES.js";var r=[{path:``,providers:I(),children:[{path:``,loadComponent:()=>import(`./chunk-CUkynfKT.js`).then(t=>t.AssistedBooking)}]}];export{r as default};

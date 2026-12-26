@@ -1,0 +1,1 @@
+import{t as Ae}from"./chunk-BB3Us8UA.js";import"./chunk-94qXqwNm.js";import"./main-RCLQXKES.js";var t=[{path:``,providers:Ae(),children:[{path:``,loadComponent:()=>import(`./chunk-Dz7GQ8_x.js`).then(o=>o.WorkersPage)},{path:`:id`,loadComponent:()=>import(`./chunk-Db3qMRSe.js`).then(o=>o.WorkerPage)}]}];export{t as default};

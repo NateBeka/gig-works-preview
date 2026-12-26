@@ -1,0 +1,1 @@
+import{Cn as b,En as k,On as z}from"./main-RCLQXKES.js";function l(o,c,r){if(!o)return null;let{code:e}=z(o);return e!==`NOT_FOUND`?k(b[e].message,r.lang()):(r.loaded(),r.lang(),r.t(`console.notFound.${c}`))}export{l as t};

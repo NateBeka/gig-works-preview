@@ -1,0 +1,1 @@
+var t=/\{\{\s*([a-zA-Z][a-zA-Z0-9_]*)\s*\}\}/g;function i(n){return`{{${n}}}`}function o(n){return[...new Set([...n.matchAll(t)].map(r=>r[1]))]}function g(n,r){return n.replace(t,(e,s)=>r[s]??e)}export{i as n,o as r,g as t};
